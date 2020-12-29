@@ -23,6 +23,7 @@
 hs_err_pid*
 # Ignore build directories
 target
+*.iml
 
 # Ignore IDE specific files
 .classpath
