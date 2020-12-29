@@ -30,4 +30,5 @@ target
 .settings
 .idea/
 .project
+.gradle/
 
